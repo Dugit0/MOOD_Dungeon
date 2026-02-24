@@ -1,0 +1,131 @@
+# Russian (Russia) translations for PROJECT.
+# Copyright (C) 2024 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2024-04-28 17:49+0300\n"
+"PO-Revision-Date: 2024-04-28 17:50+0300\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ru_RU\n"
+"Language-Team: ru_RU <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.15.0\n"
+
+# move
+#: mood/server/__init__.py:131
+msgid "Moved to ({}, {})\n"
+msgstr "Перемещение в ({}, {})\n"
+
+# addmon
+#: mood/server/__init__.py:145
+msgid "{} added monster {} with {}hp to ({}, {}) saying '{}'\n"
+msgid_plural "{} added monster {} with {}hp to ({}, {}) saying '{}'\n"
+msgstr[0] "{} добавил монстра {} с {} очком здоровья на ({}, {}), говорящего '{}'\n"
+msgstr[1] "{} добавил монстра {} с {} очками здоровья на ({}, {}), говорящего '{}'\n"
+msgstr[2] "{} добавил монстра {} с {} очками здоровья на ({}, {}), говорящего '{}'\n"
+
+# addmon
+#: mood/server/__init__.py:153
+msgid "Replaced the old monster\n"
+msgstr "Предыдущий монстр был заменен\n"
+
+# attack
+#: mood/server/__init__.py:167
+msgid "No {} here\n"
+msgstr "Нет тут никакого {}!\n"
+
+# attack with sword
+#: mood/server/__init__.py:173
+msgid "{} attacked {} with sword, damage {}hp\n"
+msgid_plural "{} attacked {} with sword, damage {}hp\n"
+msgstr[0] "{} выхватил меч и атаковал {}, нанеся {} единицу урона\n"
+msgstr[1] "{} выхватил меч и атаковал {}, нанеся {} единицы урона\n"
+msgstr[2] "{} выхватил меч и атаковал {}, нанеся {} единиц урона\n"
+
+# attack with spear
+#: mood/server/__init__.py:176
+msgid "{} attacked {} with spear, damage {}hp\n"
+msgid_plural "{} attacked {} with spear, damage {}hp\n"
+msgstr[0] "{} выхватил копье и атаковал {}, нанеся {} единицу урона\n"
+msgstr[1] "{} выхватил копье и атаковал {}, нанеся {} единицы урона\n"
+msgstr[2] "{} выхватил копье и атаковал {}, нанеся {} единиц урона\n"
+
+# attack with axe
+#: mood/server/__init__.py:179
+msgid "{} attacked {} with axe, damage {}hp\n"
+msgid_plural "{} attacked {} with axe, damage {}hp\n"
+msgstr[0] "{} выхватил топор и атаковал {}, нанеся {} единицу урона\n"
+msgstr[1] "{} выхватил топор и атаковал {}, нанеся {} единицы урона\n"
+msgstr[2] "{} выхватил топор и атаковал {}, нанеся {} единиц урона\n"
+
+# attack
+#: mood/server/__init__.py:187
+msgid "{} died\n"
+msgstr "{} умер\n"
+
+# attack
+#: mood/server/__init__.py:193
+msgid "{} now has {}hp\n"
+msgid_plural "{} now has {}hp\n"
+msgstr[0] "{} сейчас имеет {} очко здоровья\n"
+msgstr[1] "{} сейчас имеет {} очка здоровья\n"
+msgstr[2] "{} сейчас имеет {} очков здоровья\n"
+
+# sayall
+#: mood/server/__init__.py:207
+msgid "{}: {}\n"
+msgstr "{}: {}\n"
+
+# movemonsters
+#: mood/server/__init__.py:222
+msgid "Moving monsters: on\n"
+msgstr "Бродячие монстры включены\n"
+
+# movemonsters
+#: mood/server/__init__.py:227
+msgid "Moving monsters: off\n"
+msgstr "Бродячие монстры отключены\n"
+
+# locale
+#: mood/server/__init__.py:241
+msgid "Set up locale: {}"
+msgstr "Установлена локаль: {}"
+
+# log in
+#: mood/server/__init__.py:262
+msgid "User '{}' logged in\n"
+msgstr "Пользователь '{}' зашел в подземелье\n"
+
+# log out
+#: mood/server/__init__.py:293 mood/server/__init__.py:307
+msgid "User '{}' logged out\n"
+msgstr "Пользователь '{}' вышел из подземелья\n"
+
+# random monster move right
+#: mood/server/__init__.py:367
+msgid "{} moved one cell right\n"
+msgstr "{} сдвинулся вправо на одну клетку\n"
+
+# random monster move left
+#: mood/server/__init__.py:368
+msgid "{} moved one cell left\n"
+msgstr "{} сдвинулся влево на одну клетку\n"
+
+# random monster move down
+#: mood/server/__init__.py:369
+msgid "{} moved one cell down\n"
+msgstr "{} сдвинулся вниз на одну клетку\n"
+
+# random monster move up
+#: mood/server/__init__.py:370
+msgid "{} moved one cell up\n"
+msgstr "{} сдвинулся вверх на одну клетку\n"
+

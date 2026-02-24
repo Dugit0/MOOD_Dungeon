@@ -1,0 +1,25 @@
+[project]
+name = "mood"
+description = "Multi user dangeoon based on cowsay"
+authors = [{name = "Dmitry Astrakhantsev", email = "dmitry.astrakhantsev@gmail.com"}]
+dependencies = ["python-cowsay"]
+version = "1.0.0"
+
+[project.scripts]
+moodserver = "mood.server:run_server"
+moodclient = "mood.client:run_client"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-dir]
+mood = "mood"
+
+[tool.setuptools.package-data]
+mood = [
+    "po/ru_RU.UTF-8/LC_MESSAGES/mood.server.mo",
+    "docs/*/*/*",
+    "docs/*/*",
+    "docs/*",
+    ]

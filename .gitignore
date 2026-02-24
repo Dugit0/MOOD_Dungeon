@@ -1,0 +1,12 @@
+*.lock
+inp
+out
+tmp
+temp
+meow
+_build
+build
+__pycache__
+*.pot
+*.mo
+*.db
